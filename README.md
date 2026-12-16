@@ -2,6 +2,26 @@
 
 `3d-constructor-vr-controls` turns XR controllers into character commands for virtual reality games built on the **IT-Kamianets 3D Engine**. It is the VR counterpart of `3d-constructor-character-view-controls`: the same `CharacterCommand`, so the motor, the network and bots don't care which device made it, and VR players play with flat-screen players.
 
+### Install
+
+In Unity open Window > Package Manager > + > Add package from git URL and enter the URL with the version tag:
+
+```text
+https://github.com/IT-Kamianets/3d-constructor-vr-controls.git#v0.1.0
+```
+
+or add it to `Packages/manifest.json` of the game (pin a tag, never a branch):
+
+```json
+{
+  "dependencies": {
+    "com.itkamianets.3d-constructor-vr-controls": "https://github.com/IT-Kamianets/3d-constructor-vr-controls.git#v0.1.0"
+  }
+}
+```
+
+The versions are the tags `v<version>`, listed on the [releases page](https://github.com/IT-Kamianets/3d-constructor-vr-controls/releases) with their changelog. The repository has no tag yet: the first release creates `v0.1.0`. Unity needs 6000.6 or newer.
+
 ### Logic
 
 This package belongs to the constructor layer. It uses `3d-unity-input` (actions, poses), `3d-unity-character` (the command) and `3d-unity-xr` (the rig that carries the view); it never reads a device itself and holds no game rules.
