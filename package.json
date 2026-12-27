@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "displayName": "IT-Kamianets 3D Engine: VR Constructor Controls",
   "description": "VR controls for the IT-Kamianets 3D Engine: XR controllers to CharacterCommand (stick movement relative to the head, turning, room-scale steps, real crouching) and the hand aim ray, the VR counterpart of the character-view controls.",
-  "unity": "6000.6",
+  "unity": "6000.7",
   "license": "MIT",
   "author": {
     "name": "IT Kamianets"

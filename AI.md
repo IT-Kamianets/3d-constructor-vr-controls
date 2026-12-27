@@ -6,7 +6,7 @@ so the motor, the network and bots do not care which device made it. It reads ac
 `3d-unity-input`, drives the `CharacterMotor` of `3d-unity-character`, and sits on the `XRCharacterRig` of
 `3d-unity-xr` (a dependency, along with the Input System). It never reads a device itself and holds no game rules.
 Namespace `ITKamianets.Engine.VR`, assembly `ITKamianets.Engine.VR.Controls` (Runtime),
-`ITKamianets.Engine.VR.Controls.Editor` (Editor, no code yet). Unity 6000.6. Version in `package.json`.
+`ITKamianets.Engine.VR.Controls.Editor` (Editor, no code yet). Unity 6000.7. Version in `package.json`.
 
 ## Public API by file
 
@@ -49,7 +49,7 @@ Namespace `ITKamianets.Engine.VR`, assembly `ITKamianets.Engine.VR.Controls` (Ru
 
 CI does not run Unity (no license): C# is not compiled and `Tests/` do not run there. CI checks the changeset,
 `package.json`, the `.meta` pairs and the release step. Compile and run the Test Runner (EditMode and PlayMode)
-in Unity 6000.6 before opening a pull request, and say so in it. Walking, turning and crouching need a headset or
+in Unity 6000.7 before opening a pull request, and say so in it. Walking, turning and crouching need a headset or
 the XR Interaction Toolkit's Device Simulator; say which one you used.
 
 ## Releasing
