@@ -20,7 +20,7 @@ or add it to `Packages/manifest.json` of the game (pin a tag, never a branch):
 }
 ```
 
-The versions are the tags `v<version>`, listed on the [releases page](https://github.com/IT-Kamianets/3d-constructor-vr-controls/releases) with their changelog. The repository has no tag yet: the first release creates `v0.1.0`. Unity needs 6000.6 or newer.
+The versions are the tags `v<version>`, listed on the [releases page](https://github.com/IT-Kamianets/3d-constructor-vr-controls/releases) with their changelog. The repository has no tag yet: the first release creates `v0.1.0`. Unity needs 6000.7 or newer.
 
 ### Logic
 
